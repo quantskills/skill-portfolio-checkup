@@ -180,8 +180,10 @@ portfolio-checkup/
 ├── references/
 │   └── checkup-guide.md          # 📒 Concentration/HHI, weighted aggregation, exposure thresholds, deviation, score, blueprint, QA
 ├── agents/
-│   └── openai.yaml               # OpenAI/Codex adapter
-└── LICENSE                       # GPL-3.0
+│   ├── cursor-rule.mdc           # Cursor adapter
+│   ├── openai.yaml               # OpenAI/Codex adapter
+│   └── portable-loader.md        # Claude Code/Hermes/OpenClaw adapter
+└── LICENSE                       # GPL-3.0-only
 ```
 
 ---

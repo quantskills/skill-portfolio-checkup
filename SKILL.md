@@ -36,12 +36,12 @@ quantSkills:
     - hermes
     - openclaw
     - cursor
-  status: stable
+  status: draft
   validation_level: rules-only
   maintainer_type: community
   summary_zh: 输入一个持仓组合清单（代码+权重/市值），输出组合层级的体检报告：结构与集中度、估值与财务质量分布、风险敞口聚合（解禁/质押/减持/ST）、基准偏离与资金面。
   summary_en: Portfolio-level checkup skill that uses Pandadata to aggregate single-stock signals into portfolio structure, concentration, weighted valuation/quality, risk exposure, and benchmark deviation.
-  license: GPL-3.0
+  license: GPL-3.0-only
   requires:
     - skill-pandadata-api
 ---

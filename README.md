@@ -180,8 +180,10 @@ portfolio-checkup/
 ├── references/
 │   └── checkup-guide.md          # 📒 集中度/HHI、加权聚合、风险敞口阈值、基准偏离、体检评分、报告蓝图、QA清单
 ├── agents/
-│   └── openai.yaml               # OpenAI/Codex 适配
-└── LICENSE                       # GPL-3.0
+│   ├── cursor-rule.mdc           # Cursor 适配
+│   ├── openai.yaml               # OpenAI/Codex 适配
+│   └── portable-loader.md        # Claude Code/Hermes/OpenClaw 适配
+└── LICENSE                       # GPL-3.0-only
 ```
 
 ---
