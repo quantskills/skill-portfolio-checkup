@@ -46,6 +46,38 @@ quantSkills:
     - skill-pandadata-api
 ---
 
+```json qsh-form
+{
+  "version": 1,
+  "task": {
+    "placeholder": "粘贴持仓代码及权重/市值，或上传 portfolio.json，并补充体检范围",
+    "required": true
+  },
+  "fields": [
+    {
+      "key": "index",
+      "label": "对比基准",
+      "type": "select",
+      "default": "000300.SH",
+      "options": [
+        { "value": "000300.SH", "label": "沪深300" },
+        { "value": "000905.SH", "label": "中证500" },
+        { "value": "000016.SH", "label": "上证50" },
+        { "value": "000852.SH", "label": "中证1000" },
+        { "value": "399006.SZ", "label": "创业板指" }
+      ]
+    },
+    {
+      "key": "focus",
+      "label": "重点关注",
+      "type": "text",
+      "placeholder": "例如：行业集中度、解禁质押、估值质量或基准偏离"
+    }
+  ],
+  "prompt_template": "{{#task}}任务与材料：\n{{task}}\n\n{{/task}}{{#attachments}}用户上传的材料（已放入工作区）：\n{{attachments}}\n\n{{/attachments}}读取并规范化用户持仓，明确按权重、市值或等权的统一权重口径，以 {{index}} 为基准，{{#focus}}重点检查：{{focus}}；{{/focus}}聚合分析行业/概念集中度、Top-N 与 HHI、估值和财务质量、解禁/质押/减持/ST 风险暴露、基准行业偏离及区间收益相关性，披露数据覆盖权重和缺失项，仅给风险提醒，输出中文报告。"
+}
+```
+
 # Portfolio Checkup
 
 Use this skill to turn a **holdings list** (symbols plus weights or market value) into a sourced Chinese **portfolio-level** health report. It does not analyze one stock in isolation: it rolls single-stock facts up to the portfolio layer and answers questions like *how concentrated am I, how much of my book is exposed to unlocks/pledges/reductions, and where do I deviate from my benchmark*.
